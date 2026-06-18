@@ -1,0 +1,4 @@
+[
+  {"service": "db",    "change": "failover to replica sql-order-02", "at": "T-3m", "risk": "high"},
+  {"service": "queue", "change": "scaled consumers 2->4",            "at": "T-2h", "risk": "low"}
+]

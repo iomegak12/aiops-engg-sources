@@ -1,0 +1,7 @@
+[
+  {"id": "INC-2001", "text": "primary database failed over to replica"},
+  {"id": "INC-2002", "text": "DB cluster failover, app seeing timeouts"},
+  {"id": "INC-2003", "text": "datastore promoted standby, connection errors cascading"},
+  {"id": "INC-2004", "text": "cache evictions spiking, hit-rate collapsed and latency rising"},
+  {"id": "INC-2005", "text": "TLS certificate for the public API expired, clients rejecting handshake"}
+]

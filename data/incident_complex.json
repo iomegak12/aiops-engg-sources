@@ -1,0 +1,10 @@
+{
+  "symptom": "api/cache/queue timing out against db",
+  "ground_truth_root": "network-partition",
+  "facts": {
+    "db_health": "healthy (CPU/mem normal, accepting local connections)",
+    "db_reachability": "UNREACHABLE from api/cache subnet",
+    "nsg_change": "deny-rule added to db-subnet 4m ago",
+    "infra": "all nodes healthy"
+  }
+}

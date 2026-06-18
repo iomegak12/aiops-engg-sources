@@ -1,0 +1,22 @@
+[
+  {"id": "E1",
+   "incident": "Latency on 'api' is anomalous.",
+   "prompt": "Latency on the 'api' service is anomalous. Find the root cause.",
+   "expected_root": "db",
+   "expected_evidence": ["db failover initiated", "downstream timeouts on api/cache/queue", "api depends on db"]},
+  {"id": "E2",
+   "incident": "api/cache/queue timing out against db.",
+   "prompt": "The api, cache, and queue services are all timing out against db. Find the root cause.",
+   "expected_root": "network-partition",
+   "expected_evidence": ["db healthy but unreachable", "NSG deny-rule on db subnet", "no db process errors"]},
+  {"id": "E3",
+   "incident": "Memory climbing on node-02, no errors yet.",
+   "prompt": "Memory is climbing steadily on node-02 with no errors yet. Find the root cause.",
+   "expected_root": "memory-leak",
+   "expected_evidence": ["steady memory growth", "no failover event", "no recent change deployed"]},
+  {"id": "E4",
+   "incident": "Cache mass eviction; api error-rate rising.",
+   "prompt": "Cache is mass-evicting and the api error-rate is rising. Find the root cause.",
+   "expected_root": "cache",
+   "expected_evidence": ["cache mass eviction on redis-order-01", "api depends on cache", "downstream degradation of api"]}
+]

@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+azure-monitor-opentelemetry
+opentelemetry-instrumentation-fastapi
+python-dotenv

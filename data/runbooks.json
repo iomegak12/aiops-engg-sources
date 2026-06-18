@@ -1,0 +1,10 @@
+[
+  {"id":"RB-014","title":"DB Failover Runbook","category":"runbook","source":"wiki/RB-014",
+   "content":"On primary DB failover: 1) confirm replica sql-order-02 is healthy and promoted; 2) verify the app picked up the new connection string; 3) flush stale cache connections; 4) watch error rate recovery; 5) if cascade persists >10m, page DBA."},
+  {"id":"PM-2025-11","title":"Postmortem: DB failover cascade (Nov 2025)","category":"postmortem","source":"wiki/PM-2025-11",
+   "content":"A primary DB failover cascaded to api/cache/queue. Root cause: cache held stale DB connections after failover, prolonging timeouts. Fix: forced cache connection flush. Action item: automate connection-flush on failover."},
+  {"id":"RB-022","title":"Cache Eviction Runbook","category":"runbook","source":"wiki/RB-022",
+   "content":"On high cache eviction rate: review memory pressure, key TTLs, and hot keys; scale the cache tier if sustained; verify client retry/backoff is configured."},
+  {"id":"KB-101","title":"API Latency Troubleshooting","category":"kb","source":"wiki/KB-101",
+   "content":"General API latency checklist: downstream dependency health, thread pool saturation, GC pauses, connection pool limits, and slow external calls."}
+]

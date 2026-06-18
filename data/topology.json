@@ -1,0 +1,6 @@
+{
+  "api":   {"depends_on": ["db", "cache"], "tier": "frontend"},
+  "cache": {"depends_on": ["db"],          "tier": "data"},
+  "queue": {"depends_on": ["db"],          "tier": "data"},
+  "db":    {"depends_on": [],              "tier": "data"}
+}

@@ -1,0 +1,27 @@
+[project]
+name = "aiops-lab-guides"
+version = "0.2.0"
+description = "AIOps Engineering: Building Intelligent Operations at Scale — hands-on lab guides and runnable artifacts."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+    { name = "Ramkumar J Dhamodharan", email = "jd.ramkumar@gmail.com" },
+]
+maintainers = [
+    { name = "Ramkumar J Dhamodharan", email = "jd.ramkumar@gmail.com" },
+]
+keywords = ["aiops", "observability", "sre", "azure-monitor", "agents", "rca", "mcp"]
+# Core OrderService app dependencies (the demo service the labs instrument).
+# Individual labs install additional packages — see each lab's [PRE-CLASS] section.
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "azure-monitor-opentelemetry>=1.8.8",
+    "opentelemetry-instrumentation-fastapi>=0.46b0",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Homepage = "https://www.redivac.co.in"
+Author = "https://www.redivac.co.in"
